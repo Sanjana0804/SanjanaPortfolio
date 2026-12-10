@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description"
+    content="Computer Science graduate portfolio — projects, technical skills, internship experience and certificates.">
+  <title>Sanjana | Computer Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">&lt;/&gt;</span><span>Sanjana<span
+            class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i
+          data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a
+          href="#experience">Experience</a><a href="#certificates">Certificates</a>
+        <a class="nav-contact" href="#contact">Let's talk <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="pulse-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Sanjana<span class="accent"></span><br><span class="gradient-text">Aspiring Developer</span></h1>
+        <p class="hero-description">A Computer Science fresher who enjoys turning ideas into useful, thoughtful digital
+          experiences.
+          Currently learning, building, and looking for the next opportunity to grow.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-ghost" href="assets/sanjana.pdf" download>Download résumé <i
+              data-lucide="download"></i></a>
+        </div>
+        <div class="hero-socials">
+          <!-- GitHub icon -->
+
+          <a href="https://github.com/Sanjana0804" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+
+
+          <!-- LinkedIn Icon -->
+          <a href="https://www.linkedin.com/in/sanjana-maurya-57ba69281?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <!-- Email icon -->
+
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sanjana.maurya0816@gmail.com&su=Career%20Opportunity&body=Hello%20Sanjana%2C%0A%0AI%20visited%20your%20portfolio%20and%20was%20impressed%20by%20your%20skills%20and%20projects.%20I%20would%20love%20to%20connect%20with%20you%20to%20discuss%20a%20potential%20career%20opportunity%20or%20collaboration.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20to%20connect.%0A%0ABest%20regards%2C%0A[Your%20Name]"
+            target="_blank" rel="noopener noreferrer">
+
+            <i data-lucide="mail"></i>
+          </a>
+
+          <!-- <span class="social-caption">Let's build something meaningful</span>-->
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="profile-frame">
+          <div class="profile-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <div class="profile-placeholder">
+            <div class="avatar-symbol"><i data-lucide="code-2"></i></div>
+            <p class="code-line"><span>const</span> developer = {</p>
+            <p class="code-line indent">curiosity: <b>true</b>,</p>
+            <p class="code-line indent">learning: <b>"every day"</b>,</p>
+            <p class="code-line indent">building: <b>"the future"</b></p>
+            <p class="code-line">};</p>
+            <div class="terminal-cursor"></div>
+          </div>
+        </div>
+        <div class="float-card float-card-top"><span class="float-icon purple"><i
+              data-lucide="layers"></i></span><span><b>Creative thinker</b><small>Ideas into interfaces</small></span>
+        </div>
+        <div class="float-card float-card-bottom"><span class="float-icon green"><i
+              data-lucide="rocket"></i></span><span><b>Always learning</b><small>One project at a time</small></span>
+        </div>
+        <div class="hero-star star-one">✳</div>
+        <div class="hero-star star-two">✦</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <!-- About Section-->
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Curious by nature<br><span class="muted-heading">Developer by choice</span></h2>
+      </div>
+      <div class="about-grid">
+        
+<div class="about-note reveal">
+
+    <div class="quote-mark">“</div>
+
+    <p>
+        I am a Computer Science student and aspiring developer who enjoys turning ideas into practical, user-friendly digital experiences. I believe the best way to learn technology is by building real-world projects, solving problems, and continuously exploring new tools and technologies. Over the past 2–3 months, I have also worked on creating portfolio websites for other people, gaining practical experience in web design, responsive layouts, and developing websites that reflect each person's unique identity. I am passionate about improving my skills, learning new technologies, and building meaningful projects that combine creativity with functionality.
+    </p>
+
+    <div class="quote-mark2">”</div>
+
+</div>
+
+        <div class="about-details reveal">
+          <div class="detail-card"><span class="detail-icon"><i data-lucide="graduation-cap"></i></span>
+            <div>
+              <h3>Education</h3>
+
+
+              <p>Bechelors of Computer Application(BCA)</p><small> Persuing Tecnia Advance Study Centre ·
+                2023-2026</small></li>
+            </div>
+          </div>
+          <div class="detail-card"><span class="detail-icon"><i data-lucide="target"></i></span>
+            <div>
+              <h3>Career focus</h3>
+              <p>Web Development · Software Development · Frontend Development · Computer Operator</p><small>Open to
+                entry-level roles and internships</small>
+            </div>
+          </div>
+          <div class="detail-card"><span class="detail-icon"><i data-lucide="map-pin"></i></span>
+            <div>
+              <h3>Based in</h3>
+              <p>New Delhi, India</p><small>Open to remote and on-site opportunities</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills I’m growing <span class="accent">.</span></h2>
+        <p class="section-subtitle">A practical mix of languages, tools, and concepts I use to bring projects to life.
+        </p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon">
+              <i data-lucide="braces"></i>
+            </span>
+            <span class="skill-number">01</span>
+          </div>
+          <h3>Programming</h3>
+          <div class="chip-list">
+            <span>C</span>
+            <span>C++</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>PHP</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon">
+              <i data-lucide="panels-top-left"></i>
+            </span>
+            <span class="skill-number">02</span>
+          </div>
+          <h3>Web development</h3>
+          <div class="chip-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>JQuery</span>
+            <span>Responsive UI</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon">
+              <i data-lucide="database"></i>
+            </span>
+            <span class="skill-number">03</span>
+          </div>
+          <h3>Database & tools</h3>
+          <div class="chip-list">
+            <span>MySQL</span>
+            <span>Linux</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Xamp</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon">
+              <i data-lucide="brain"></i>
+            </span>
+            <span class="skill-number">04</span>
+          </div>
+          <h3>Core concepts</h3>
+          <div class="chip-list">
+            <span>OOP</span>
+            <span>DBMS</span>
+            <span>Computer Network</span>
+            <span>Operating System</span>
+            <span>DSA basics</span>
+            <span>Problem solving</span>
+          </div>
+        </article>
+      </div>
+      <!-- <p class="edit-tip"><i data-lucide="info"></i> Keep only the technologies she can confidently discuss in an
+        interview.</p>-->
+    </section>
+    <!-- Project Section-->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Projects in progress<br>and beyond<span class="accent">.</span></h2>
+          </div>
+          <p class="section-subtitle">A few things I’ve built while learning, experimenting, and solving real problems.
+          </p>
+        </div>
+        <div class="project-filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All projects</button>
+          <button class="filter-btn" data-filter="web">Web development</button>
+          <button class="filter-btn" data-filter="Cpp">C++</button>
+          <button class="filter-btn" data-filter="Java">Java</button>
+          <button class="filter-btn" data-filter="Python">Python</button>
+          <button class="filter-btn" data-filter="PHP">PHP</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="Cpp">
+            <div class="project-image"><img src="assets/projects/project-1.jpg"
+                alt="Screenshot of student management system"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 01</span><button class="zoom-button"
+                data-preview="assets/projects/project-1.jpg" data-title="Student Management System"
+                aria-label="Preview Student Management System screenshot"><i data-lucide="maximize-2"></i></button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type">C++</span><span class="project-year">2024</span>
+              </div>
+              <h3>Student Management System</h3>
+              <p>A simple platform to organize student records, manage details, and make information easier to access.
+              </p>
+              <div class="tech-list"><span>C++</span><span>File Handling</span></div>
+              <div class="project-links"><a href="https://github.com/Sanjana0804/Student-Management-System"
+                  target="_blank" rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://your-live-demo.example.com" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <!-- Project2-->
+          <article class="project-card reveal" data-category="Java">
+            <div class="project-image"><img src="assets/projects/Number Guessing Game.jpg"
+                alt="Screenshot of Java productivity tool"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 02</span><button class="zoom-button"
+                data-preview="assets/projects/Number Guessing Game.jpg" data-title="Number Guessing Game "
+                aria-label="Preview Number Guessing Game screenshot"><i data-lucide="maximize-2"></i></button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type">Java</span><span class="project-year">2024</span>
+              </div>
+              <h3>Number Guessing Game</h3>
+              <p>An interactive number guessing game where players try to find a randomly generated number between 1 and 100. Built with HTML, CSS, and JavaScript, it features instant hints,
+                 attempt tracking, a best-score system, and a fun celebration animation when the correct number is guessed.</p>
+              <div class="tech-list"><span>Java</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Logic</span><span>Game Development</span></div>
+              <div class="project-links"><a href="https://github.com/Sanjana0804/Number-guessing-game" target="_blank"
+                  rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://sanjana0804.github.io/Number-guessing-game/" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <!--project 3-->
+          <article class="project-card reveal" data-category="PHP">
+            <div class="project-image"><img src="assets/projects/Netflix_Clone.jpg"
+                alt="Screenshot of Netflix clone project"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 03</span><button class="zoom-button"
+                data-preview="assets/projects/Netflix_Clone.jpg" data-title="Netflix Clone"
+                aria-label="Preview Netflix Clone screenshot"><i data-lucide="maximize-2"></i></button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type"> HTML CSS</span><span
+                  class="project-year">2026</span>
+              </div>
+              <h3>Netflix Clone</h3>
+              <p>A responsive web application that mimics the core functionality of Netflix, allowing users to browse and watch movies and TV shows.</p>
+              <div class="tech-list">
+                <span>PHP</span><span>SQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-links"><a href="https://github.com/Sanjana0804/Netflix_Clone" target="_blank"
+                  rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://sanjana0804.github.io/Netflix_Clone/" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+
+          <!--project 4-->
+          <article class="project-card reveal" data-category="PHP">
+            <div class="project-image"><img src="assets/projects/Hostel Management system.jpg"
+                alt="Screenshot of library database project"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 04</span><button class="zoom-button"
+                data-preview="assets/projects/Hostel Management system.jpg" data-title="Hostel Management System"
+                aria-label="Preview Hostel Management System screenshot"><i data-lucide="maximize-2"></i></button></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type"> PHP DATABASE</span><span
+                  class="project-year">2026</span>
+              </div>
+              <h3>Hostel Management System</h3>
+              <p>A database-backed system to maintain booked rooms records, monitor availability, and streamline basic
+                hostel
+                operations.</p>
+              <div class="tech-list">
+                <span>PHP</span><span>SQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-links"><a href="https://github.com/Sanjana0804/Hostel-Management-system"
+                  target="_blank" rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://your-live-demo.example.com" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          
+          <!--project 5-->
+          <article class="project-card reveal" data-category="PHP">
+            <div class="project-image"><img src="assets/projects/hospital management system.png"
+                alt="Screenshot of library database project"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 05</span><button class="zoom-button"
+                data-preview="assets/projects/Hospital Management System.jpg" data-title="Hospital Management System"
+                aria-label="Preview Hospital Management System screenshot"><i data-lucide="maximize-2"></i></button></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type"> PHP DATABASE</span><span
+                  class="project-year">2026</span>
+              </div>
+              <h3>Hospital Management System</h3>
+              <p>A database-backed system to maintain pateints records, monitor availability of bed,hospital equipments(wheelchair,operations tools, blood reports) and streamline basic
+                hospital
+                operations.</p>
+              <div class="tech-list">
+                <span>PHP</span><span>SQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-links"><a href="https://github.com/Sanjana0804/Hospital-Management-system"
+                  target="_blank" rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://your-live-demo.example.com" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+           <!--project 6-->
+          <article class="project-card reveal" data-category="PHP">
+            <div class="project-image"><img src="assets/projects/Coffee_shop.jpg"
+                alt="Screenshot of library database project"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 06</span><button class="zoom-button"
+                data-preview="assets/projects/Coffee_shop.jpg" data-title="Coffee Shop Management System"
+                aria-label="Preview Coffee Shop  screenshot"><i data-lucide="maximize-2"></i></button></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type"> HTML CSS JS</span><span
+                  class="project-year">2026</span>
+              </div>
+              <h3>Coffee Shop landing page</h3>
+              <p>A responsive landing page for a coffee shop, showcasing their menu, about section, and contact information.</p>
+              <div class="tech-list">
+          <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-links"><a href="https://sanjana0804.github.io/coffee_shop_landingpage/"
+                  target="_blank" rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://sanjana0804.github.io/coffee_shop_landingpage/" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <!--project 7-->
+          <article class="project-card reveal" data-category="PHP">
+            <div class="project-image"><img src="assets/projects/Birthday.jpg"
+                alt="Birthday website project screenshot"
+                onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'"><span
+                class="image-label">PROJECT 07</span><button class="zoom-button"
+                data-preview="assets/projects/Birthday.jpg" data-title="Birthday Website"
+                aria-label="Preview Birthday Website screenshot"><i data-lucide="maximize-2"></i></button></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-type"> HTML CSS JS</span><span
+                  class="project-year">2026</span>
+              </div>
+              <h3>Birthday Website</h3>
+              <p>A responsive website for wishing and feeling special, featuring interactive elements and a personalized message section.</p>
+              <div class="tech-list">
+          <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-links"><a href="https://sanjana0804.github.io/Birthday/"
+                  target="_blank" rel="noreferrer">Source code <i data-lucide="github"></i></a><a
+                  href="https://sanjana0804.github.io/Birthday/" target="_blank" rel="noreferrer">Live demo <i
+                    data-lucide="arrow-up-right"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <!--<div class="add-project-note reveal"><i data-lucide="plus-circle"></i><span>Have more projects? Duplicate a
+            <code>.project-card</code> in <code>index.html</code>, update the details, screenshot, technology tags, and
+            links.</span></div>
+      </div>-->
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHERE I'M LEARNING</p>
+        <h2>Experience that builds<br><span class="muted-heading">momentum.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"><i data-lucide="briefcase-business"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-top"><span class="timeline-label">INTERNSHIP</span><span class="timeline-date">2 MONTHS
+                · 2026</span></div>
+            <h3>Intern — Intern Developer / Development</h3>
+            <h4>SISL Info Tech · Malviya Nagar, Delhi / In Office</h4>
+            <p>Worked alongside a team to learn professional workflows, apply technical knowledge, and contribute to
+              assigned tasks.</p>
+            <ul>
+              <li>Contributed to a project or task using relevant tools and technologies.</li>
+              <li>Practised collaboration, documentation, and problem-solving.</li>
+              <li>Learned how development work is planned, tested, and delivered.</li>
+            </ul>
+            <div class="tech-list"><span>Replace with actual tools</span><span>Teamwork</span><span>Learning</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"><i data-lucide="graduation-cap"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-top"><span class="timeline-label">EDUCATION</span><span class="timeline-date">
+                Dec 2022 — Jun 2025</span></div>
+            <h3>Diploma in Computer Science</h3>
+            <h4>Kasturba DSEU Pitampura Campus / Delhi Skill Enterprenuership University</h4>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section certificates-section" id="certificates">
+      <div class="container">
+
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow">ALWAYS LEARNING</p>
+            <h2>Certificates &amp; courses<span class="accent"></span></h2>
+          </div>
+          <p class="section-subtitle">
+            Courses and credentials that reflect my commitment to continuous learning.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+
+          <!-- C++ Certificate -->
+          <article class="cert-card reveal">
+            <div class="cert-art cert-purple">
+              <img src="assets/certificates/C++DCA Certificate.jpg" alt="C++ course certificate">
+            </div>
+            <div class="cert-content">
+              <p class="cert-provider">Delhi Coding Academy</p>
+              <h3>C++ Programming</h3>
+              <p>Object Oriented Programming Using C++</p>
+              <a href="assets/certificates/C++.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Internship Certificate -->
+          <article class="cert-card reveal">
+            <div class="cert-art cert-blue">
+              <img src="assets/certificates/Sanjana -Internship letter.jpg" alt="Internship certificate">
+            </div>
+            <div class="cert-content">
+              <p class="cert-provider">SISL Infotech Pvt. Ltd.</p>
+              <h3>Internship</h3>
+              <p>Successfully completed an internship in the development department.</p>
+              <a href="assets/certificates/Sanjana -Internship letter.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Java Certificate -->
+          <article class="cert-card reveal">
+            <div class="cert-art cert-blue">
+              <img src="assets/certificates/JavaDCA Certificate.jpg" alt="Java certificate">
+            </div>
+            <div class="cert-content">
+              <p class="cert-provider">Delhi Coding Academy</p>
+              <h3>Core Java</h3>
+              <p>Object Oriented Programming Using Core Java</p>
+              <a href="assets/certificates/Java.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Scaler Certificate -->
+          <article class="cert-card reveal">
+
+            <div class="cert-art cert-blue">
+              <img src="assets/certificates/scaler.jpeg" alt="Scaler certificate">
+            </div>
+            <div class="cert-content">
+              <p class="cert-provider">Scaler</p>
+              <h3>Java Course – Mastering the Fundamentals</h3>
+              <p>Programming fundamentals and Java concepts.</p>
+              <a href="assets/certificates/scaler.jpeg" target="_blank" rel="noopener noreferrer">
+                View certificate <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </article>
+
+
+           <!-- python  Certificate -->
+          <article class="cert-card reveal">
+
+            <div class="cert-art cert-blue">
+              <img src="assets/certificates/Udemy  Python certificate.jpg" alt="Python certificate">
+            </div>
+            <div class="cert-content">
+              <p class="cert-provider">Udemy</p>
+              <h3>Python</h3>
+              <p>Python Programming Masterclass</p>
+              <a href="assets/certificates/python certificate.pdf" target="_blank" rel="noopener noreferrer">
+                View certificate <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </article>
+
+         
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+          <h2>Let’s make<br>something <span class="gradient-text">great.</span></h2>
+          <p>I’m excited to start my career, learn from a great team, and contribute to meaningful work. Have a role or
+            project in mind? Let’s connect.</p>
+          
+<a class="button button-primary"
+   href="https://mail.google.com/mail/?view=cm&fs=1&to=sanjana.maurya0816@gmail.com&su=Career%20Opportunity&body=Hello%20Sanjana%2C%0A%0AI%20visited%20your%20portfolio%20and%20was%20impressed%20by%20your%20skills%20and%20projects.%20I%20would%20love%20to%20connect%20with%20you%20to%20discuss%20a%20potential%20career%20opportunity%20or%20collaboration.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20to%20connect.%0A%0ABest%20regards%2C%0A[Your%20Name]"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    Get in touch
+    <i data-lucide="arrow-up-right"></i>
+</a>
+
+
+        </div>
+        <div class="contact-links">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sanjana.maurya0816@gmail.com&su=Interested%20in%20Your%20Profile%20-%20Sanjana&body=Hello%20Sanjana%2C%0A%0AI%20visited%20your%20portfolio%20and%20was%20impressed%20by%20your%20work%20and%20projects.%20I%20would%20love%20to%20connect%20with%20you%20to%20discuss%20potential%20career%20opportunities%20or%20collaboration.%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="contact-icon">
+        <i data-lucide="mail"></i>
+    </span>
+
+    <span>
+        <small>EMAIL ME</small>
+        <b>sanjana.maurya0816@gmail.com</b>
+    </span>
+
+    <i data-lucide="arrow-up-right"></i>
+</a>
+
+          <a href="https://www.linkedin.com/in/sanjana-maurya-57ba69281?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">
+
+            <span class="contact-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </span>
+
+            <span>
+              <small>CONNECT ON</small>
+              <b>LinkedIn</b>
+            </span>
+
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+          <a href="https://github.com/Sanjana0804" target="_blank" rel="noopener noreferrer">
+
+            <span class="contact-icon">
+              <i class="fa-brands fa-github"></i>
+            </span>
+
+            <span>
+              <small>EXPLORE MY CODE</small>
+              <b>GitHub</b>
+            </span>
+
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+          
+<a href="https://wa.me/919211605998?text=Hello%20Sanjana!%20I%20visited%20your%20portfolio%20and%20was%20impressed%20by%20your%20skills%20and%20projects.%20I%20would%20love%20to%20connect%20with%20you%20to%20discuss%20potential%20career%20opportunities%20or%20collaboration.%20Looking%20forward%20to%20hearing%20from%20you!"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="contact-icon">
+        <i class="fa-brands fa-whatsapp"></i>
+    </span>
+
+    <span>
+        <small>CONNECT ON WHATSAPP</small>
+        <b>WHATSAPP</b>
+    </span>
+
+    <i data-lucide="arrow-up-right"></i>
+</a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span
+          class="brand-mark">&lt;/&gt;</span><span>Sanjana<span class="brand-dot">.</span></span></a>
+      <p>Designed with curiosity. Built with code.</p><a class="back-top" href="#home">BACK TO TOP <i
+          data-lucide="arrow-up"></i></a><small>© <span id="year"></span> Sanjana All rights reserved.</small>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Project screenshot preview"><button
+      class="lightbox-close" id="lightboxClose" aria-label="Close preview"><i data-lucide="x"></i></button>
+    <div class="lightbox-content"><img id="lightboxImage" src="" alt="">
+      <p id="lightboxTitle"></p>
+    </div>
+  </div>
+
+
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js">
+    lucide.createIcons();
+  </script>
+
+
+</body>
+
+</html>
